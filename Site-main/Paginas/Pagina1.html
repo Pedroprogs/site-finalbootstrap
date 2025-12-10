@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Página Inicial - Internacional</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+<div class='container-fluid p-0'>
+
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color:#C00000;">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Internacional</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="Pagina1.html">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="Pagina2.html">História</a></li>
+        <li class="nav-item"><a class="nav-link" href="Pagina3.html">titulos</a></li>
+        <li class="nav-item"><a class="nav-link" href="Pagina4.html">Atendimento</a></li>
+        <li class="nav-item"><a class="nav-link" href="cadastro.html">cadastro</a></li>
+        <li class="nav-item"><a class="nav-link" href="team.html">time</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<section class="container my-5">
+  <div id="carouselBeira" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+        <img src="imagens/carrossel1.png" class="d-block w-100">
+        <div class="carousel-caption bg-dark bg-opacity-50 p-2 rounded">Estádio Beira-Rio iluminado após reformas pós-enchentes.</div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="imagens/carrossel2.png" class="d-block w-100">
+        <div class="carousel-caption bg-dark bg-opacity-50 p-2 rounded">Comemoração da permanência do Internacional na Série A.</div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="imagens/carrossel3.png" class="d-block w-100">
+        <div class="carousel-caption bg-dark bg-opacity-50 p-2 rounded">Novo uniforme do Inter – A Sinfonia Perfeita.</div>
+      </div>
+
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselBeira" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselBeira" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+  <div class="mt-4">
+
+ 
+  <div class="legenda-lateral active" id="legenda1">
+    <h3>Reformas Pós-Enchentes</h3>
+    <p>O Beira-Rio passou por amplas reformas após as enchentes no Rio Grande do Sul,
+    garantindo segurança, modernização e recuperação estrutural.</p>
+  </div>
+
+ 
+  <div class="legenda-lateral d-none" id="legenda2">
+    <h3>Permanência na Série A</h3>
+    <p>A comemoração histórica marcou a campanha de recuperação do Inter para assegurar
+    sua vaga na Série A do Brasileirão.</p>
+  </div>
+
+
+  <div class="legenda-lateral d-none" id="legenda3">
+    <h3>Novo Uniforme — A Sinfonia Perfeita</h3>
+    <p>A nova camisa do Inter homenageia glórias históricas com design moderno inspirado
+    na elegância e na identidade colorada.</p>
+  </div>
+
+</div>
+
+  
+</section>
+
+<section class="container my-5">
+  <h2 class="text-center mb-3">Localização</h2>
+  <div class="ratio ratio-16x9">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18..." loading="lazy"></iframe>
+  </div>
+</section>
+
+<footer class="py-3 text-center text-white" style="background-color:#C00000;">
+  © 2025 Internacional
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</div>
+<script>
+const legendas = {
+  0: document.getElementById("legenda1"),
+  1: document.getElementById("legenda2"),
+  2: document.getElementById("legenda3")
+};
+
+const carousel = document.getElementById('carouselBeira');
+
+carousel.addEventListener('slide.bs.carousel', function (event) {
+  
+  
+  Object.values(legendas).forEach(div => div.classList.add("d-none"));
+
+ 
+  legendas[event.to].classList.remove("d-none");
+});
+</script>
+
+</body>
+</html>

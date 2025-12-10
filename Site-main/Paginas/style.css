@@ -1,0 +1,100 @@
+.header{
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 350px;
+    display: flex;
+    align-items: first baseline;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    border: 2px solid var(--border-color);
+    box-shadow: 0 0 20px var(--shadow);
+    border-radius: 100px;
+}
+.nav-item{
+    position: relative;
+    transition:all 0.4s;
+    scale: 1;
+    cursor: pointer;
+    color: rgb(255, 0, 0);
+    font-weight: 700; 
+    text-shadow: 0 0 10px var(--shadow);
+
+}
+.nav-item:hover{
+    scale: 1.2;
+    text-shadow: 0 0 20px var(--shadow);
+
+}
+.nav-item::after{
+    content:"" ;
+    position:absolute;
+    width: 0;
+    height: 2px;
+    bottom: -2px;
+    left: 50%;
+    border-radius: 2px;
+    background-color: var(--after-bg);
+    box-shadow: 0 0 5px 0 var(--shadow);
+    transition: all 0.4s;
+}
+.nav-item:hover::after{
+    width: 100%;
+    box-shadow: 0 0 5px 2px var(--shadow);
+    left: 0;
+}
+.container{
+    display: flex;
+    flex-direction: end;
+    align-items: center;
+    order: -1;
+    gap: 20px;
+    background: linear-gradient(135deg, #ff0000, #f78c8c); 
+  color: #ffffff;
+}
+.container2{
+    display: flex;
+    flex-direction: end;
+    align-items: center;
+    order: -1;
+    gap: 20px;
+}
+h1{
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+}
+h4{
+    color: red;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h3{
+    color: rgb(255, 255, 255);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+h2{
+    color: rgb(255, 255, 255);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+p{
+   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    
+}
+footer{
+    background-color: red;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+body.pagina2{
+     background-color: rgb(255, 59, 59);
+}
+body.pagina4{
+    background-color: rgb(255, 255, 255);
+}
+header{
+    background-color: rgb(255, 0, 0);
+}
+body.cadastro {
+  background: linear-gradient(80deg, #ffffff, #ff0000); 
+}
